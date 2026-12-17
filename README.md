@@ -178,12 +178,12 @@ Steps to be Taken for Data Cleaning
 
 # Future Scope
 
-• Advanced Predictive Analytics: Develop more sophisticated models using machine learning to better predict booking trends and pricing strategies.
-• Personalized Recommendations: Implement algorithms to provide personalized recommendations for guests based on their past behaviors and preferences.
-• Dynamic Pricing Models: Create dynamic pricing models that adjust rates in real-time based on demand, competition, and market conditions.
-Geospatial Analysis: Conduct in-depth geospatial analysis to understand how location factors influence booking rates and guest preferences.
-• Integration with External Data: Incorporate external data sources such as local events, weather patterns, and economic indicators to enhance the accuracy of the analysis.
-• Host and Guest Behavior Analysis: Analyze long-term trends in host and guest behaviors to identify shifts in the market and emerging patterns in the hospitality industry.
+1) Advanced Predictive Analytics: Develop more sophisticated models using machine learning to better predict booking trends and pricing strategies.
+2) Personalized Recommendations: Implement algorithms to provide personalized recommendations for guests based on their past behaviors and preferences.
+3) Dynamic Pricing Models: Create dynamic pricing models that adjust rates in real-time based on demand, competition, and market conditions.
+4) Geospatial Analysis: Conduct in-depth geospatial analysis to understand how location factors influence booking rates and guest preferences.
+5) Integration with External Data: Incorporate external data sources such as local events, weather patterns, and economic indicators to enhance the accuracy of the analysis.
+6) Host and Guest Behavior Analysis: Analyze long-term trends in host and guest behaviors to identify shifts in the market and emerging patterns in the hospitality industry.
 
 # Conclusion 
 
