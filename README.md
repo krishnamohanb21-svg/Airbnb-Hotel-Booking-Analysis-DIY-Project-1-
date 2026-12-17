@@ -12,30 +12,30 @@ This is an end to end data analysis project of Airbnb Data, carried out in Pytho
 # Dataset Fields
 
 Given below are the most of the important fields of the dataset, which we have made use of this project:
-ID : Unique identifier of the Airbnb listing.
-Name : Name of the Airbnb listing.
-Host ID : Unique identifier of the host.
-Host Identity Verified : The identity of the host is verified or not.
-Host Name : The name of the host.
-Neighbourhood Group : The larger neighborhood containing the property.
-Neighbourhood : The more specific neighborhood where the property is located.
-Latitude & Longitude : The geographic coordinates (latitude and longitude) of the property.
-Country & Country Code : the country the property belongs to.
-Instant Bookable : Whether the listing can be booked instantly.
-Cancellation Policy : The policy concerning cancellations of the listing.
-Room Type : Type of accommodation offered.
-Construction Year : Year in which the property was constructed.
-Price : Price of the Airbnb listing.
-Service Fee : The service fee charged per booking.
-Minimum Nights : The minimum number of nights required to book the property.
-Number of Reviews : The total number of reviews the listing received.
-Last Review : Date of the last review for the listing.
-Reviews per Month : The average number of reviews per month the listing receives.
-Review Rate Number : Rating/review score for the listing.
-Calculated Host Listings Count : The number of listings the host has calculated for this group.
-Availability 365 : The number of days the listing is available throughout the year.
-House Rules : Rules imposed by the listing owner or host for a stay.
-License : Listing license information.
+1) ID : Unique identifier of the Airbnb listing.
+2) Name : Name of the Airbnb listing.
+3) Host ID : Unique identifier of the host.
+4) Host Identity Verified : The identity of the host is verified or not.
+5) Host Name : The name of the host.
+6) Neighbourhood Group : The larger neighborhood containing the property.
+7) Neighbourhood : The more specific neighborhood where the property is located.
+8) Latitude & Longitude : The geographic coordinates (latitude and longitude) of the property.
+9) Country & Country Code : the country the property belongs to.
+10) Instant Bookable : Whether the listing can be booked instantly.
+11) Cancellation Policy : The policy concerning cancellations of the listing.
+12) Room Type : Type of accommodation offered.
+13) Construction Year : Year in which the property was constructed.
+14) Price : Price of the Airbnb listing.
+15) Service Fee : The service fee charged per booking.
+16) Minimum Nights : The minimum number of nights required to book the property.
+17) Number of Reviews : The total number of reviews the listing received.
+18) Last Review : Date of the last review for the listing.
+19) Reviews per Month : The average number of reviews per month the listing receives.
+20) Review Rate Number : Rating/review score for the listing.
+21) Calculated Host Listings Count : The number of listings the host has calculated for this group.
+22) Availability 365 : The number of days the listing is available throughout the year.
+23) House Rules : Rules imposed by the listing owner or host for a stay.
+24) License : Listing license information.
 
 
 # Project Objectives
@@ -43,13 +43,13 @@ License : Listing license information.
 The analysis aims to answer the following questions:
 1) What are the different property/room types available in the dataset?
 2) Which neighborhood group has the highest number of Airbnb listings?
-3)Which neighborhood group has the highest average listing price?
-4)Is there a relationship between the construction year of a property and its price?
-5)Who are the top 10 hosts based on calculated host listing count?
-6)Are hosts with verified identities more likely to receive positive reviews?
-7)Is there a correlation between listing price and service fee?
-8)What is the average review rate number, and does it vary according to neighborhood group and room type?
-9)Are hosts with a higher number of calculated listings more likely to maintain higher availability throughout the year?
+3) Which neighborhood group has the highest average listing price?
+4) Is there a relationship between the construction year of a property and its price?
+5) Who are the top 10 hosts based on calculated host listing count?
+6) Are hosts with verified identities more likely to receive positive reviews?
+7) Is there a correlation between listing price and service fee?
+8) What is the average review rate number, and does it vary according to neighborhood group and room type?
+9) Are hosts with a higher number of calculated listings more likely to maintain higher availability throughout the year?
 
 
 # What is Data Wrangling ? 
